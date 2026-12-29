@@ -1,0 +1,4 @@
+# Only used with KOTO_LOAD_METIS := false. Everything that hard-depends on these
+# modules (scheduler, cpufreq_sugov_ext, fpsgo, ...) is skipped too, see README.md.
+blocklist metis
+blocklist mi_schedule
